@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shahad Alharbi portfolio</title>
 <meta name="claude:search" content="A personal developer portfolio for a backend and full-stack developer from Riyadh. It shows featured web projects with real screenshots, creative coding experiments with live demos and video clips, foundations work in C, skills and education. Dark night-garden look with a glowing interactive 3D rose in the opening screen. Also: personal website, CV site, resume page, project showcase.">
-<meta name="description" content="Shahad Alharbi, junior backend and full-stack developer in Riyadh. Python, Flask, PostgreSQL and React. Lead backend engineer on Maksab, a live marketplace for Saudi home businesses.">
+<meta name="description" content="Shahad Alharbi, full-stack developer working with data and AI in Riyadh. Python, Flask, PostgreSQL and React. Lead backend engineer on Maksab, a live marketplace for Saudi home businesses.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Shahad Alharbi · Backend & Full-Stack Developer">
+<meta property="og:title" content="Shahad Alharbi · Full-Stack Developer | Data & AI">
 <meta property="og:description" content="Python, Flask, PostgreSQL and React. Lead backend engineer on Maksab, a live marketplace for Saudi home businesses with online payments.">
 <meta property="og:image" content="https://shahadeissaalharbi.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -146,7 +146,7 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;text-align:ce
   <h1>Shahad Alharbi</h1>
   <div class="ar" dir="rtl" style="text-align:left">شهد الحربي</div>
   <p class="open">Open to work · Junior backend, full-stack, or AI &amp; data roles · Riyadh or remote</p>
-  <p class="role">Backend &amp; full-stack developer. Python, Flask, PostgreSQL and React.</p>
+  <p class="role">Full-stack developer working with data &amp; AI. Python, Flask, PostgreSQL and React.</p>
   <p class="lead">I was the lead backend engineer on Maksab, a live marketplace with online payments, where I built the checkout, payment webhooks, security and tests. I also like turning math into things you can see, like the rose beside this text.</p>
   <div class="cta">
    <a class="btn fill" href="#work">See my work</a>
@@ -279,7 +279,9 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;text-align:ce
  <div class="mail">shahadeissa111@gmail.com</div>
  <div class="cta">
   <a class="btn fill" href="mailto:shahadeissa111@gmail.com">Email me</a>
+  <a class="btn" href="https://www.linkedin.com/in/shahadeissaalharbi">LinkedIn</a>
   <a class="btn" href="https://github.com/shahadeissaalharbi">GitHub profile</a>
+  <a class="btn" href="Shahad_Alharbi_CV.pdf" download>Download CV</a>
  </div>
 </div></section>
 
@@ -308,7 +310,7 @@ const skl=[
 ];
 document.getElementById('skl').innerHTML=skl.map(g=>`<div><h3>${g[0]}</h3><div class="tags">${g[1].map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
-const LINKEDIN='', CV='';
+const LINKEDIN='https://www.linkedin.com/in/shahadeissaalharbi', CV='Shahad_Alharbi_CV.pdf';
 document.getElementById('extra').outerHTML=(LINKEDIN?`<a class="btn" href="${esc(LINKEDIN)}">LinkedIn</a>`:'')+(CV?`<a class="btn" href="${esc(CV)}">CV (PDF)</a>`:'');
 const sh=document.getElementById('shots'),cnt=document.getElementById('cnt'),n=sh.children.length;
 const at=()=>Math.round(sh.scrollLeft/sh.clientWidth);
