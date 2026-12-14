@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shahad Alharbi portfolio</title>
+<meta name="claude:search" content="A personal developer portfolio for a backend and full-stack developer from Riyadh. It shows featured web projects with real screenshots, creative coding experiments with live demos and video clips, foundations work in C, skills and education. Dark night-garden look with a glowing interactive 3D rose in the opening screen. Also: personal website, CV site, resume page, project showcase.">
+<meta name="description" content="Shahad Alharbi, junior backend and full-stack developer in Riyadh. Python, Flask, PostgreSQL and React. Lead backend engineer on Maksab, a live marketplace for Saudi home businesses.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shahad Alharbi · Backend & Full-Stack Developer">
+<meta property="og:description" content="Python, Flask, PostgreSQL and React. Lead backend engineer on Maksab, a live marketplace for Saudi home businesses with online payments.">
+<meta property="og:image" content="https://shahadeissaalharbi.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c0a10;--panel:#19131d;--line:#33283a;--ink:#f6eef2;--soft:#c9b9c3;--rose:#ff8fb3;--deep:#2a1724;--leaf:#8fd6a8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:600}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px}
+p{margin:0 0 12px}
+a{color:var(--rose)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+img,video{max-width:100%;display:block}
+.ar{font-family:Tajawal,system-ui,sans-serif}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;font-size:17px}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(12,10,16,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:Sora,sans-serif;font-weight:600;margin-right:auto;white-space:nowrap}
+nav .scroll{display:flex;gap:4px}
+nav .scroll a{color:var(--soft);text-decoration:none;padding:10px 10px;border-radius:8px;font-size:15px}
+nav .scroll a:hover{color:var(--ink);background:var(--panel)}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding-top:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(40px,6.2vw,72px);font-weight:700;letter-spacing:-.02em}
+.hero .ar{font-size:24px;color:var(--rose);margin:8px 0 18px}
+.hero .role{font-size:19px;margin-bottom:10px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--rose);color:var(--rose)}
+.btn.fill{background:var(--rose);color:#1a0d14}
+.stage{position:relative;aspect-ratio:1/1;max-height:640px;width:100%;border-radius:28px;overflow:hidden;background:#0c0a10;box-shadow:0 0 0 1px var(--line)}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.stage small{position:absolute;left:16px;bottom:14px;right:16px;color:var(--soft);font-size:13px;pointer-events:none}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.facts div{font-size:14px;color:var(--soft)}
+.facts strong{display:block;font-family:Sora,sans-serif;font-size:30px;color:var(--ink);font-weight:600;line-height:1.1}
+
+.feat{background:var(--deep)}
+.big{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:36px}
+.big+.big{margin-top:64px;padding-top:56px;border-top:1px solid #432b3b}
+.kicker{color:var(--rose);font-weight:600;font-size:15px;margin-bottom:8px}
+.big h3{font-size:clamp(26px,3.2vw,36px);margin-bottom:12px}
+ul.pts{margin:14px 0;padding-left:20px;color:var(--soft)}
+ul.pts li{margin:4px 0}
+ul.pts b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(255,143,179,.12);color:#ffd2e1}
+.links{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.note{font-size:13px;color:var(--soft)}
+
+/* layered diagram for HBnB */
+.layers{display:grid;gap:10px}
+.layer{border-radius:14px;padding:16px 18px;background:var(--panel);border:1px solid #432b3b}
+.layer b{display:block;font-family:Sora,sans-serif;font-weight:600}
+.layer span{font-size:14px;color:var(--soft)}
+.layer:nth-child(1){border-color:var(--rose)}
+.arrow{justify-self:center;color:var(--rose);font-size:18px;line-height:1}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.parts div{border-top:3px solid var(--rose);padding-top:8px;font-size:13px;color:var(--soft)}
+.parts div:nth-child(2){border-color:#e9a3c4}.parts div:nth-child(3){border-color:#c58ad9}.parts div:nth-child(4){border-color:#8fb4ff}
+.parts b{display:block;color:var(--ink);font-size:14px}
+
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.card{background:var(--panel);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .m{aspect-ratio:16/10;background:#000;position:relative;overflow:hidden}
+.card .m video,.card .m iframe,.card .m img{width:100%;height:100%;object-fit:cover;border:0}
+.card .t{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .t p{color:var(--soft);font-size:15px}
+.card .links{margin-top:auto}
+.twin{display:grid;grid-template-columns:1fr 1fr;height:100%}
+
+.sys{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+.sys a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border-radius:16px;padding:20px;border:1px solid transparent}
+.sys a:hover{border-color:var(--rose)}
+.sys code{font-size:13px;color:var(--leaf);font-family:ui-monospace,Menlo,monospace}
+.sys h3{font-size:18px;margin:6px 0 8px}
+.sys p{color:var(--soft);font-size:15px;margin:0}
+
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;margin-top:28px}
+.skills h3{font-size:16px;color:var(--rose);margin-bottom:10px}
+.skills .tags span{background:var(--panel);color:var(--ink);font-size:14px;padding:7px 13px}
+
+.contact{background:var(--rose);color:#1a0d14}
+.contact h2{font-size:clamp(32px,5vw,56px)}
+.contact p{color:#3a1d2a;font-size:18px;max-width:58ch}
+.contact .btn{border-color:#1a0d14;color:#1a0d14}
+.contact .btn.fill{background:#1a0d14;color:var(--rose)}
+.contact .mail{font-family:Sora,sans-serif;font-size:clamp(18px,2.6vw,26px);margin-top:20px;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;text-align:center}
+
+.open{display:inline-block;background:rgba(143,214,168,.14);color:var(--leaf);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;margin:0 0 14px}
+.pts-h{font-weight:600;margin:14px 0 0}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;border-radius:16px;scrollbar-width:none}
+.shots figure{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.shots img{width:100%;border-radius:14px;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.sbtn{display:flex;align-items:center;gap:12px;margin:6px 0 4px}
+.sbtn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rose);background:transparent;color:var(--rose);font-size:22px;cursor:pointer}
+.sbtn span{color:var(--soft);font-size:14px}
+.edu{display:grid;gap:4px;background:var(--panel);border-radius:16px;padding:18px 20px;margin-top:20px;max-width:760px}
+.edu span{color:var(--soft)}
+@media(max-width:860px){
+ .hero,.big{grid-template-columns:minmax(0,1fr)}
+ .stage{aspect-ratio:4/3}
+ .grid3{grid-template-columns:minmax(0,1fr)}
+ .big .vis{order:-1}
+}
+@media(max-width:560px){
+ .parts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ nav .scroll{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <b>Shahad Alharbi</b>
+ <div class="scroll">
+  <a href="#work">Work</a><a href="#creative">Creative</a><a href="#systems">Foundations</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+ </div>
+</div></nav>
+
+<header class="band"><div class="wrap hero">
+ <div>
+  <h1>Shahad Alharbi</h1>
+  <div class="ar" dir="rtl" style="text-align:left">شهد الحربي</div>
+  <p class="open">Open to work · Junior backend or full-stack roles · Riyadh or remote</p>
+  <p class="role">Backend &amp; full-stack developer. Python, Flask, PostgreSQL and React.</p>
+  <p class="lead">I was the lead backend engineer on Maksab, a live marketplace with online payments, where I built the checkout, payment webhooks, security and tests. I also like turning math into things you can see, like the rose beside this text.</p>
+  <div class="cta">
+   <a class="btn fill" href="#work">See my work</a>
+   <a class="btn" href="https://github.com/shahadeissaalharbi">GitHub</a>
+   <span id="extra"></span>
+  </div>
+  <div class="facts">
+   <div><strong>96</strong>Maksab commits, top on the team</div>
+   <div><strong>1</strong>live product with payments</div>
+   <div><strong>2026</strong>Holberton School</div>
+  </div>
+ </div>
+ <div class="stage">
+  <iframe src="rose.html" title="Taif Rose, an interactive WebGL rose" loading="eager"></iframe>
+  <small>Taif Rose, live WebGL. Drag to turn it, click to make it bloom.</small>
+ </div>
+</div></header>
+
+<section class="band feat" id="work"><div class="wrap">
+ <h2>Featured work</h2>
+ <p class="lead">Two full-stack products built in teams, each with a layered Flask back end.</p>
+
+ <article class="big">
+  <div>
+   <div class="kicker">Live product · Lead backend engineer · team of 4</div>
+   <h3>Maksab <span class="ar">مَكْسَب</span></h3>
+   <p class="lead">A platform for Saudi home-based and family businesses. Owners price their products fairly with a smart calculator, buy wholesale supplies from suppliers, pay online and track their orders.</p>
+   <p class="pts-h">What I built</p>
+   <ul class="pts">
+    <li><b>Checkout and payments:</b> Moyasar integration, a verified payment webhook, and emails to the merchant and suppliers when a payment is confirmed</li>
+    <li><b>Stock safety:</b> structured stock and minimum-order errors, plus a job that cancels stale checkouts and returns their stock</li>
+    <li><b>Security:</b> JWT-protected endpoints, restricted CORS and rate-limited login</li>
+    <li><b>Pricing calculator API</b>, account endpoints, and the TomTom delivery-location feature</li>
+    <li><b>Testing and CI:</b> Pytest suites for cart, products and orders, and a GitHub Actions workflow</li>
+   </ul>
+   <div class="tags"><span>Python</span><span>Flask</span><span>PostgreSQL</span><span>React 19</span><span>Vite</span><span>Docker</span><span>Moyasar</span><span>TomTom</span></div>
+   <div class="links"><a href="https://maksab.website/">Visit maksab.website →</a><a href="https://github.com/Ryma976/Portfolio_Project">Project documentation →</a></div>
+   <p class="note">The source repository is private.</p>
+  </div>
+  <div class="vis">
+   <div class="shots" id="shots" tabindex="0" aria-label="Maksab screenshots">
+    <figure><img src="media/maksab-landing.jpg" alt="Maksab home page: a box of supplies passed between two hands, with the headline about owning your profit"><figcaption>Home page</figcaption></figure>
+    <figure><img src="media/maksab-calc.jpg" alt="Pricing calculator showing material, packaging and labor costs and a suggested price per piece" loading="lazy"><figcaption>Pricing calculator, with its built-in example</figcaption></figure>
+    <figure><img src="media/maksab-trader.jpg" alt="Wholesale marketplace with product cards, categories, search and price filters" loading="lazy"><figcaption>Wholesale marketplace</figcaption></figure>
+   </div>
+   <div class="sbtn"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><span id="cnt">1 / 3</span><button type="button" id="next" aria-label="Next screenshot">›</button></div>
+   <p class="note">Screens from the Maksab front end. Marketplace products are the app's demo data.</p>
+  </div>
+ </article>
+
+ <article class="big">
+  <div>
+   <div class="kicker">Full stack · four stages</div>
+   <h3>HBnB Evolution</h3>
+   <p class="lead">An Airbnb-style rental marketplace that grows from a design blueprint into a working app with a web client.</p>
+   <ul class="pts">
+    <li><b>Facade pattern</b> between the API and the User, Place, Review and Amenity models</li>
+    <li><b>JWT auth</b> with role-based access control</li>
+    <li><b>SQLAlchemy</b> persistence, from in-memory to SQLite and MySQL</li>
+    <li><b>Vanilla JS client</b> that reads the API and keeps the token in a cookie</li>
+   </ul>
+   <div class="tags"><span>Python</span><span>Flask</span><span>SQLAlchemy</span><span>JWT</span><span>UML</span><span>HTML · CSS · JS</span></div>
+   <div class="links"><a href="https://github.com/shahadeissaalharbi/holbertonschool-hbnb">View repository →</a></div>
+  </div>
+  <div class="vis">
+   <div class="layers">
+    <div class="layer"><b>Presentation</b><span>Flask REST API and web client</span></div>
+    <div class="arrow">↓</div>
+    <div class="layer"><b>Business logic</b><span>Facade → User · Place · Review · Amenity</span></div>
+    <div class="arrow">↓</div>
+    <div class="layer"><b>Persistence</b><span>In-memory → SQLite / MySQL</span></div>
+   </div>
+   <div class="parts">
+    <div><b>Part 1</b>UML blueprint</div><div><b>Part 2</b>API and logic</div><div><b>Part 3</b>Auth and database</div><div><b>Part 4</b>Web client</div>
+   </div>
+  </div>
+ </article>
+</div></section>
+
+<section class="band" id="creative"><div class="wrap">
+ <h2>Creative coding</h2>
+ <p class="lead">Small experiments where the math is the art: shaders, noise, perspective and hand tracking.</p>
+ <div class="grid3">
+  <div class="card">
+   <div class="m"><iframe src="rose.html" title="Taif Rose" loading="lazy"></iframe></div>
+   <div class="t">
+    <h3>Taif Rose <span class="ar">وردة الطائف</span></h3>
+    <p>A 3D rose drawn in about 40k glowing points and lines with raw WebGL. Each petal is a parametric surface that blooms open layer by layer. One HTML file, no libraries.</p>
+    <div class="tags"><span>WebGL</span><span>GLSL</span><span>JavaScript</span></div>
+    <div class="links"><a href="https://shahadeissaalharbi.github.io/taif-rose/">Live demo →</a><a href="https://github.com/shahadeissaalharbi/taif-rose">Code →</a></div>
+   </div>
+  </div>
+  <div class="card">
+   <div class="m"><video src="media/hand.mp4" poster="media/hand.jpg" autoplay muted loop playsinline></video></div>
+   <div class="t">
+    <h3>Hand Portal</h3>
+    <p>Your thumbs and index fingers become the corners of a frame on the webcam, and everything inside it turns thermal, ASCII, pixel or neon in real time.</p>
+    <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>NumPy</span></div>
+    <div class="links"><a href="https://github.com/shahadeissaalharbi/hand-portal">Code →</a></div>
+   </div>
+  </div>
+  <div class="card">
+   <div class="m"><div class="twin"><video src="media/beach.mp4" poster="media/beach.jpg" autoplay muted loop playsinline></video><video src="media/daisy.mp4" poster="media/daisy.jpg" autoplay muted loop playsinline></video></div></div>
+   <div class="t">
+    <h3>ASCII Scenes</h3>
+    <p>A moonlit beach and a daisy field drawn only with text characters. Each frame is built in one NumPy operation from pre-rendered glyph masks, with fBm noise for clouds and waves.</p>
+    <div class="tags"><span>Python</span><span>NumPy</span><span>Pygame</span></div>
+    <div class="links"><a href="https://github.com/shahadeissaalharbi/ascii-scenes">Code →</a></div>
+   </div>
+  </div>
+ </div>
+ <p class="note" style="margin-top:12px">The Hand Portal clip is the repository's demo animation with drawn hands; the app itself tracks real hands from the webcam.</p>
+</div></section>
+
+<section class="band" id="systems" style="background:var(--panel)"><div class="wrap">
+ <h2>Foundations</h2>
+ <p class="lead">At Holberton School I learned how computers work underneath: memory, processes, data structures and servers.</p>
+ <div class="sys" id="sys"></div>
+</div></section>
+
+<section class="band" id="skills" style="background:var(--deep)"><div class="wrap">
+ <h2>Skills and education</h2>
+ <div class="edu"><b>Holberton School, Riyadh</b><span>Software engineering program, 2026. C, Linux, Python, JavaScript, databases, web infrastructure, and team projects reviewed by peers.</span></div>
+ <div class="skills" id="skl"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <h2>Let's build something</h2>
+ <p>Open to learning, collaborating and new opportunities in full-stack development, AI and data.</p>
+ <div class="mail">shahadeissa111@gmail.com</div>
+ <div class="cta">
+  <a class="btn fill" href="mailto:shahadeissa111@gmail.com">Email me</a>
+  <a class="btn" href="https://github.com/shahadeissaalharbi">GitHub profile</a>
+ </div>
+</div></section>
+
+<footer>Shahad Alharbi · Riyadh</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh='https://github.com/';
+const sys=[
+ ['holbertonschool-simple_shell','brdga4/holbertonschool-simple_shell','Simple Shell','A UNIX command interpreter in C: tokenizing, PATH lookup, fork and execve, interactive and piped modes. Checked with Valgrind.','C · team project'],
+ ['holbertonschool-printf','nourafah1/holbertonschool-printf','_printf','printf rebuilt from scratch with flags, width, precision and length modifiers, writing through a 1024-byte buffer.','C · team project'],
+ ['holbertonschool-sorting_algorithms','razanalk/holbertonschool-sorting_algorithms','Sorting algorithms','Bubble, selection, quick sort, and insertion sort that swaps doubly linked list nodes, with Big O notes.','C · team project'],
+ ['holbertonschool-binary_trees','shahadeissaalharbi/holbertonschool-binary_trees','Binary trees','Insert, traverse, measure and test trees: height, depth, balance, full, perfect, sibling and uncle.','C'],
+ ['holbertonschool-softy-pinko-docker','shahadeissaalharbi/holbertonschool-softy-pinko-docker','Softy Pinko Docker','An Nginx reverse proxy load-balancing two Flask API servers, plus a static front end, all in Docker Compose.','Docker · Nginx · Flask'],
+ ['holbertonschool-low_level_programming','shahadeissaalharbi/holbertonschool-low_level_programming','Low-level programming','Pointers, malloc, recursion, linked lists, file I/O, function pointers and hash tables.','C']
+];
+document.getElementById('sys').innerHTML=sys.map(s=>`<a href="${gh+esc(s[1])}"><code>${esc(s[4])}</code><h3>${esc(s[2])}</h3><p>${esc(s[3])}</p></a>`).join('');
+
+
+const skl=[
+ ['Back end',['Python','Flask','REST APIs','PostgreSQL','SQLAlchemy','MySQL','MongoDB','Node.js','JWT']],
+ ['Front end',['React','TypeScript','JavaScript ES6','Vite','HTML','CSS','WebGL']],
+ ['Systems and tools',['C','Linux','Bash','Docker','Nginx','Git','GitHub','Vercel','Pytest']],
+ ['Certifications',['Data Analyst Specialist','Microsoft Specialist','Power BI Specialist','AI Specialist','Holberton bootcamp completion']]
+];
+document.getElementById('skl').innerHTML=skl.map(g=>`<div><h3>${g[0]}</h3><div class="tags">${g[1].map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const LINKEDIN='', CV='';
+document.getElementById('extra').outerHTML=(LINKEDIN?`<a class="btn" href="${esc(LINKEDIN)}">LinkedIn</a>`:'')+(CV?`<a class="btn" href="${esc(CV)}">CV (PDF)</a>`:'');
+const sh=document.getElementById('shots'),cnt=document.getElementById('cnt'),n=sh.children.length;
+const at=()=>Math.round(sh.scrollLeft/sh.clientWidth);
+const go=d=>{const i=Math.max(0,Math.min(n-1,at()+d));sh.children[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+sh.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+sh.addEventListener('scroll',()=>{cnt.textContent=(at()+1)+' / '+n},{passive:true});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+}
+</script>
+</body>
+</html>
