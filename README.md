@@ -1,7 +1,5 @@
 # shahadeissaalharbi.github.io
 
-My personal portfolio: featured projects (Maksab, HBnB Evolution), creative coding, foundations and skills.
+My personal portfolio: projects with one key number each, education, skills and a filterable journey timeline.
 
-Plain HTML, CSS and JavaScript. The hero rose is my [Taif Rose](https://github.com/shahadeissaalharbi/taif-rose) WebGL project.
-
-To add LinkedIn or a CV button, set `LINKEDIN` and `CV` near the end of `index.html`.
+Plain HTML, CSS and JavaScript, no build step. The projects, education and journey entries are arrays near the end of `index.html`.
