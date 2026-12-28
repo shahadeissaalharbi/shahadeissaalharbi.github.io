@@ -82,7 +82,7 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 <style>
 .alt{background:var(--sand)}
 .lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--panel);border-radius:24px;overflow:hidden;margin-top:32px}
-.lead img{width:100%;height:100%;object-fit:cover;object-position:left top;min-height:260px}
+.lead img{width:100%;height:100%;object-fit:contain;background:#eaf6f1}
 .b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
 .b .d{color:var(--soft);font-size:14px}.b p{color:var(--soft)}
 .num{font-weight:500}.num b{font:700 28px Sora,sans-serif;color:var(--rose);margin-right:6px}
@@ -93,11 +93,11 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
 .c{background:var(--panel);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
 .c .m{aspect-ratio:16/9;overflow:hidden;background:#0c0a10}
-.c .m>*{width:100%;height:100%;object-fit:cover;object-position:top;border:0;display:block}
+.c .m>*{width:100%;height:100%;object-fit:cover;object-position:left top;border:0;display:block}
 .tw{display:grid!important;grid-template-columns:1fr 1fr}.tw video{width:100%;height:100%;object-fit:cover}
 .hb{background:var(--field);display:grid!important;align-content:center;gap:8px;padding:0 12%}
 .hb div{background:var(--panel);border-radius:9px;padding:8px 14px;font-size:14px;font-weight:600}.hb div:nth-child(2){margin-left:7%}.hb div:nth-child(3){margin-left:14%}
-@media(max-width:700px){.lead,.g{grid-template-columns:minmax(0,1fr)}.lead img{min-height:0;aspect-ratio:16/9}}
+@media(max-width:700px){.lead,.g{grid-template-columns:minmax(0,1fr)}.lead img{height:auto}}
 </style>
 <section class="band alt" id="work" data-say="Maksab is live. Go on, open it!"><div class="w">
  <h2>Things I built</h2><p class="sub">Each project shows the one number that says the most about it.</p>
