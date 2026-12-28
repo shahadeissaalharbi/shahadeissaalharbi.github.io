@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shahad Alharbi portfolio</title>
-<meta name="claude:search" content="A personal developer portfolio for a full-stack developer in Riyadh who works with data and AI. It shows projects as cards with one key number each, expandable training and coursework, and a filterable journey timeline. Pink and beige look with a pixel-art rose that follows the reader and comments on each section. Also: personal website, CV site, resume page, project showcase.">
+<meta name="claude:search" content="A personal developer portfolio for a full-stack developer in Riyadh who works with data and AI. It shows projects as cards, expandable training and coursework, and a filterable journey timeline. Pink and beige look with a pixel-art rose that follows the reader and comments on each section. Also: personal website, CV site, resume page, project showcase.">
 <meta name="description" content="Shahad Alharbi, full-stack developer working with data and AI in Riyadh.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shahad Alharbi · Full-Stack Developer | Data & AI">
@@ -63,20 +63,10 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 </header>
 
 <style>
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:34px}
-.stats b{display:block;font:700 clamp(34px,5vw,50px)/1 Sora,sans-serif;color:var(--rose)}
-.stats span{display:block;color:var(--soft);font-size:15px;margin-top:8px;max-width:20ch}
-@media(max-width:640px){.stats{grid-template-columns:1fr 1fr}}
 .big{font-size:clamp(19px,2.6vw,23px);line-height:1.5;max-width:44ch}
 </style>
-<section class="band" id="about" data-say="These numbers are all from real repos."><div class="w">
+<section class="band" id="about" data-say="She likes building things people can use."><div class="w">
  <p class="big">I was the lead backend engineer on <b>Maksab</b>, a live platform for Saudi home businesses, where I built the checkout, payment webhook, security and tests. I also like turning math into things you can see.</p>
- <div class="stats">
-  <div><b>96</b><span>Maksab commits, the most on the team</span></div>
-  <div><b>1</b><span>live product that takes online payments</span></div>
-  <div><b>13</b><span>automated tests on my RAG assistant</span></div>
-  <div><b>40k</b><span>points and lines in my WebGL rose</span></div>
- </div>
 </div></section>
 
 <style>
@@ -85,7 +75,6 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 .lead img{width:100%;height:100%;object-fit:contain;background:#eaf6f1}
 .b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
 .b .d{color:var(--soft);font-size:14px}.b p{color:var(--soft)}
-.num{font-weight:500}.num b{font:700 28px Sora,sans-serif;color:var(--rose);margin-right:6px}
 .tags{display:flex;flex-wrap:wrap;gap:7px}.tags span{font-size:13px;background:var(--sand);border-radius:7px;padding:4px 10px}
 .ln{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:auto}.ln a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 .more summary{cursor:pointer;font-weight:600;color:var(--rose);min-height:44px;display:flex;align-items:center}
@@ -100,11 +89,10 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 @media(max-width:700px){.lead,.g{grid-template-columns:minmax(0,1fr)}.lead img{height:auto}}
 </style>
 <section class="band alt" id="work" data-say="Maksab is live. Go on, open it!"><div class="w">
- <h2>Things I built</h2><p class="sub">Each project shows the one number that says the most about it.</p>
+ <h2>Things I built</h2><p class="sub">Products, AI tools and creative experiments.</p>
  <article class="lead"><img src="media/maksab-landing.jpg" alt="Maksab home page">
   <div class="b"><h3>Maksab <span lang="ar" style="font-family:Tajawal">مكسب</span></h3><span class="d">Sep to Nov 2026, lead backend engineer, team of 4</span>
    <p>Helps Saudi home businesses price their products, buy wholesale supplies, pay online and track orders.</p>
-   <div class="num"><b>96</b>commits, the most on the team</div>
    <details class="more"><summary>What I built</summary><ul><li>Moyasar checkout with a verified payment webhook</li><li>A job that cancels stale checkouts and returns their stock</li><li>JWT-protected endpoints, restricted CORS and rate-limited login</li><li>Pricing calculator API and TomTom delivery location</li><li>Pytest suites running in GitHub Actions</li></ul></details>
    <div class="tags"><span>Flask</span><span>PostgreSQL</span><span>React</span><span>Docker</span></div>
    <div class="ln"><a href="https://www.maksab.website">Open Maksab</a><a href="https://github.com/Ryma976/Portfolio_Project">Documentation</a></div>
@@ -179,12 +167,12 @@ $('big').innerHTML=rose;$('palb').innerHTML=rose;
 const T=a=>`<div class="tags">${a.map(x=>`<span>${x}</span>`).join('')}</div>`;
 const vid=n=>`<video src="media/${n}.mp4" poster="media/${n}.jpg" autoplay muted loop playsinline></video>`;
 const cards=[
-['PDF RAG Assistant','Dec 2026','Ask your own PDFs a question in Arabic or English. Every answer cites the file and page it came from.','13','automated tests that run offline',['Python','Gemini','NumPy','Flask','Streamlit'],[['Code',ME+'pdf-rag-assistant']],'<img src="media/rag.jpg" alt="The assistant answering a question with a page citation" loading="lazy">'],
-['HBnB Evolution','Jun to Aug 2026, team lead','An Airbnb-style rental marketplace, from UML blueprint to a working app with role-based access.','4','stages, from design to web client',['Flask','SQLAlchemy','JWT','JavaScript'],[['Code',ME+'holbertonschool-hbnb']],'<div class="hb"><div>API and web client</div><div>Business logic</div><div>Database</div></div>'],
-['Taif Rose','Dec 2026','A 3D rose that blooms open petal by petal, in one HTML file with no libraries. Drag it to turn it.','40k','glowing points and lines',['WebGL','GLSL','JavaScript'],[['Live demo','https://shahadeissaalharbi.github.io/taif-rose/'],['Code',ME+'taif-rose']],'<iframe src="rose.html" title="Taif Rose, interactive 3D rose" loading="lazy"></iframe>'],
-['Hand Portal','Dec 2026','Your fingers frame part of the webcam picture, and everything inside changes style in real time. The clip uses drawn hands.','4','live effects: thermal, ASCII, pixel, neon',['Python','OpenCV','MediaPipe'],[['Code',ME+'hand-portal']],vid('hand')],
-['ASCII Scenes','Dec 2026','A moonlit beach and a daisy field drawn only with text characters.','1','NumPy operation builds each frame',['Python','NumPy','Pygame'],[['Code',ME+'ascii-scenes']],`<div class="tw">${vid('beach')}${vid('daisy')}</div>`]];
-$('cards').innerHTML=cards.map(c=>`<article class="c"><div class="m">${c[7]}</div><div class="b"><h3>${c[0]}</h3><span class="d">${c[1]}</span><p>${c[2]}</p><div class="num"><b>${c[3]}</b>${c[4]}</div>${T(c[5])}<div class="ln">${c[6].map(l=>`<a href="${l[1]}" aria-label="${l[0]}: ${c[0]}">${l[0]}</a>`).join('')}</div></div></article>`).join('');
+['PDF RAG Assistant','Dec 2026','Ask your own PDFs a question in Arabic or English. Every answer cites the file and page it came from.',['Python','Gemini','NumPy','Flask','Streamlit'],[['Code',ME+'pdf-rag-assistant']],'<img src="media/rag.jpg" alt="The assistant answering a question with a page citation" loading="lazy">'],
+['HBnB Evolution','Jun to Aug 2026, team lead','An Airbnb-style rental marketplace, from UML blueprint to a working app with role-based access.',['Flask','SQLAlchemy','JWT','JavaScript'],[['Code',ME+'holbertonschool-hbnb']],'<div class="hb"><div>API and web client</div><div>Business logic</div><div>Database</div></div>'],
+['Taif Rose','Dec 2026','A 3D rose that blooms open petal by petal, in one HTML file with no libraries. Drag it to turn it.',['WebGL','GLSL','JavaScript'],[['Live demo','https://shahadeissaalharbi.github.io/taif-rose/'],['Code',ME+'taif-rose']],'<iframe src="rose.html" title="Taif Rose, interactive 3D rose" loading="lazy"></iframe>'],
+['Hand Portal','Dec 2026','Your fingers frame part of the webcam picture, and everything inside changes style in real time. The clip uses drawn hands.',['Python','OpenCV','MediaPipe'],[['Code',ME+'hand-portal']],vid('hand')],
+['ASCII Scenes','Dec 2026','A moonlit beach and a daisy field drawn only with text characters.',['Python','NumPy','Pygame'],[['Code',ME+'ascii-scenes']],`<div class="tw">${vid('beach')}${vid('daisy')}</div>`]];
+$('cards').innerHTML=cards.map(c=>`<article class="c"><div class="m">${c[5]}</div><div class="b"><h3>${c[0]}</h3><span class="d">${c[1]}</span><p>${c[2]}</p>${T(c[3])}<div class="ln">${c[4].map(l=>`<a href="${l[1]}" aria-label="${l[0]}: ${c[0]}">${l[0]}</a>`).join('')}</div></div></article>`).join('');
 const row=(i,t,s,d,p)=>`<details class="row"><summary><span class="i">${i}</span><span><b>${t}</b><small>${s}</small></span><small class="w2">${d}</small></summary><p>${p}</p></details>`;
 $('edu').innerHTML=[
 ['KFU','King Faisal University','B.Sc. in Computer Science and Data Analytics','','A bachelor\'s that joins computer science with data analysis.'],
