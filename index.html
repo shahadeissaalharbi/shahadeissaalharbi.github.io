@@ -40,6 +40,7 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
 .open i{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pu 2s infinite}
 @keyframes pu{50%{opacity:.35}}
 .hero p.l{font-size:19px;max-width:34ch}
+.deg{margin-top:16px;padding-left:14px;border-left:3px solid var(--rose);line-height:1.45}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 #big{justify-self:center;width:min(300px,100%);animation:sw 5s ease-in-out infinite;transform-origin:50% 100%}
 #big svg,#pal svg{display:block;width:100%}
@@ -56,6 +57,7 @@ img,video{display:block;max-width:100%}[hidden]{display:none!important}
    <h1>Hi, I'm Shahad</h1>
    <div class="ar" lang="ar">شهد الحربي</div>
    <p class="l">Full-stack developer working with data and AI. I take products from an idea to a live site.</p>
+   <p class="deg"><b>B.Sc. Computer Science and Data Analytics</b><br>King Faisal University</p>
    <div class="cta"><a class="btn f" href="#work">See my projects</a><a class="btn" href="#journey">My journey</a><a class="btn" href="Shahad_Alharbi_CV.pdf">CV</a></div>
   </div>
   <div id="big" role="img" aria-label="A pixel-art Taif rose with a small smiling face"></div>
@@ -175,9 +177,9 @@ const cards=[
 $('cards').innerHTML=cards.map(c=>`<article class="c"><div class="m">${c[5]}</div><div class="b"><h3>${c[0]}</h3><span class="d">${c[1]}</span><p>${c[2]}</p>${T(c[3])}<div class="ln">${c[4].map(l=>`<a href="${l[1]}" aria-label="${l[0]}: ${c[0]}">${l[0]}</a>`).join('')}</div></div></article>`).join('');
 const row=(i,t,s,d,p)=>`<details class="row"><summary><span class="i">${i}</span><span><b>${t}</b><small>${s}</small></span><small class="w2">${d}</small></summary><p>${p}</p></details>`;
 $('edu').innerHTML=[
-['KFU','King Faisal University','B.Sc. in Computer Science and Data Analytics','','A bachelor\'s that joins computer science with data analysis.'],
-['TM','Tuwaiq Academy with Meta','Associate Diploma, Data Science and AI','Jan 2027 – Sep 2027','35 weeks in Riyadh: data analysis, machine learning, deep learning and generative AI through projects, plus cooperative training.'],
-['HS','Holberton School by Tuwaiq Academy','Software Engineering','Feb 2026 – Dec 2026','Project-based program in Python, C, JavaScript, React, SQL, Linux, Docker and system design. Maksab was my graduation project.'],
+['KFU','B.Sc. in Computer Science and Data Analytics','King Faisal University','','A bachelor\'s that joins computer science with data analysis.'],
+['TM','Associate Diploma in Data Science and AI','Tuwaiq Academy with Meta','Jan 2027 – Sep 2027','35 weeks in Riyadh: data analysis, machine learning, deep learning and generative AI through projects, plus cooperative training.'],
+['HS','Software Engineering','Holberton School by Tuwaiq Academy','Feb 2026 – Dec 2026','Project-based program in Python, C, JavaScript, React, SQL, Linux, Docker and system design. Maksab was my graduation project.'],
 ['+','Courses and certificates','DeepLearning.AI, Google, KAUST Academy, Coursera, Satr','','Mathematics for Machine Learning and Data Science, Google Foundations: Data, KAUST machine learning and Python courses, Data Analyst, Power BI, Microsoft and AI Specialist certificates, and four UX/UI courses on Satr.']].map(r=>row(...r)).join('');
 const L=(u,t)=>` <a href="${G+u}">${t||'View the code'}</a>`;
 $('sys').innerHTML=[
